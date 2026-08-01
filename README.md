@@ -145,4 +145,3 @@ The product uses **gpt-4o-mini at runtime** for mutation and novel-candidate gen
 
 Candidate code runs in an **isolated browser execution context with timeout protection**. It is intended to protect the interactive demo from runaway code; it is not presented as a security boundary for untrusted production workloads.
 
-Git branch practice
